@@ -1,0 +1,1 @@
+The original wiki for FRED can be found [here](https://github.com/PublicHealthDynamicsLab/FRED/wiki).
